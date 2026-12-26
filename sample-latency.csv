@@ -1,0 +1,7 @@
+event_id,feed,latency_ms,quote_status
+SYN-101,synthetic_signal_feed,140.0,signal record
+SYN-101,synthetic_public_market_feed,250.0,quote present
+SYN-102,synthetic_public_market_feed,980.0,quote present
+SYN-103,synthetic_public_market_feed,1550.0,crossed quote
+SYN-104,synthetic_public_market_feed,40.0,quote present
+SYN-105,synthetic_public_market_feed,200.0,incomplete quote

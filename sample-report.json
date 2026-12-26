@@ -1,0 +1,14 @@
+{
+  "label": "Synthetic demonstration only",
+  "records_read": 6,
+  "records_with_valid_timestamps": 6,
+  "timestamp_errors": 0,
+  "market_quote_records": 5,
+  "missing_or_invalid_quotes": 1,
+  "crossed_quotes": 1,
+  "stale_records": 1,
+  "stale_threshold_ms": 1000,
+  "median_latency_ms": 225.0,
+  "p95_latency_ms": 1407.5,
+  "timestamp_errors_detail": []
+}

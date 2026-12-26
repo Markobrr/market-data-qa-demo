@@ -1,0 +1,6 @@
+{"event_id":"SYN-101","feed":"synthetic_signal_feed","source_time_utc":"2026-12-24T10:00:00.180Z","received_time_utc":"2026-12-24T10:00:00.320Z","bid":null,"ask":null}
+{"event_id":"SYN-101","feed":"synthetic_public_market_feed","source_time_utc":"2026-12-24T10:00:00.000Z","received_time_utc":"2026-12-24T10:00:00.250Z","bid":0.41,"ask":0.43}
+{"event_id":"SYN-102","feed":"synthetic_public_market_feed","source_time_utc":"2026-12-24T10:00:01.000Z","received_time_utc":"2026-12-24T10:00:01.980Z","bid":0.52,"ask":0.54}
+{"event_id":"SYN-103","feed":"synthetic_public_market_feed","source_time_utc":"2026-12-24T10:00:02.000Z","received_time_utc":"2026-12-24T10:00:03.550Z","bid":0.56,"ask":0.55}
+{"event_id":"SYN-104","feed":"synthetic_public_market_feed","source_time_utc":"2026-12-24T10:00:04.000Z","received_time_utc":"2026-12-24T10:00:04.040Z","bid":0.33,"ask":0.36}
+{"event_id":"SYN-105","feed":"synthetic_public_market_feed","source_time_utc":"2026-12-24T10:00:06.000Z","received_time_utc":"2026-12-24T10:00:06.200Z","bid":0.44,"ask":null}

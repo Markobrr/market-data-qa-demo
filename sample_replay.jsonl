@@ -1,0 +1,8 @@
+{"event_id":"SIM-201","type":"signal","received_time_utc":"2026-12-24T11:00:00.100Z"}
+{"event_id":"SIM-201","type":"quote","received_time_utc":"2026-12-24T11:00:00.130Z","bid":0.40,"ask":0.42}
+{"event_id":"SIM-202","type":"signal","received_time_utc":"2026-12-24T11:00:01.100Z"}
+{"event_id":"SIM-202","type":"quote","received_time_utc":"2026-12-24T11:00:01.180Z","bid":0.51,"ask":0.53}
+{"event_id":"SIM-203","type":"signal","received_time_utc":"2026-12-24T11:00:02.200Z"}
+{"event_id":"SIM-203","type":"quote","received_time_utc":"2026-12-24T11:00:02.100Z","bid":0.56,"ask":0.58}
+{"event_id":"SIM-204","type":"signal","received_time_utc":"2026-12-24T11:00:03.000Z"}
+{"event_id":"SIM-204","type":"quote","received_time_utc":"2026-12-24T11:00:03.050Z","bid":0.33,"ask":0.36}
