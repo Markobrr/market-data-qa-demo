@@ -47,3 +47,13 @@ The recorded sample audit reports six valid timestamped records, 225 ms median o
 ## Related paid scope
 
 This demo illustrates a bounded review of authorized feed samples. A client engagement would require a separately agreed scope, data the client may share, and explicit assumptions. This public sample was self-initiated and unpaid.
+
+## Request a paid review
+
+The Fiverr Standard package is a fixed-scope paid pilot at USD 150, with three business days for delivery.
+
+It covers one signal feed and one authorized market-data feed across up to five agreed events. The work includes timestamp, gap, stale-record, schema, and event-mapping checks, plus a paper-only replay using agreed fee and spread assumptions. You receive a concise findings report, a Python validation script, and setup notes.
+
+It does not place live orders or promise trading returns. Share only data you are authorized to provide. Do not send passwords, private API keys, or trading credentials.
+
+[View the current package on Fiverr](https://www.fiverr.com/mateoberti248/build-a-python-data-pipeline-and-validate-your-api-data).
