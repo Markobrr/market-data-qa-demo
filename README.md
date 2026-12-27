@@ -50,7 +50,7 @@ This demo illustrates a bounded review of authorized feed samples. A client enga
 
 ## Request a paid review
 
-The Fiverr Standard package is a fixed-scope paid pilot at USD 150, with three business days for delivery.
+The current Fiverr Standard package is a fixed-scope paid pilot at USD 100, with delivery in three days and up to three hours of work.
 
 It covers one signal feed and one authorized market-data feed across up to five agreed events. The work includes timestamp, gap, stale-record, schema, and event-mapping checks, plus a paper-only replay using agreed fee and spread assumptions. You receive a concise findings report, a Python validation script, and setup notes.
 
