@@ -41,6 +41,7 @@ The command writes `paper_replay.csv` and `paper_replay_summary.json`. “Stake 
 - `sample_feed.jsonl` and `sample_replay.jsonl`: invented input records.
 - `sample-report.json` and `sample-latency.csv`: example audit output.
 - `sample-audit-report.md`: human-readable explanation of the sample findings and limitations.
+- View the [concise HTML readout](client-summary-en.html) for the sample findings, per-feed timing, and limitations.
 
 The recorded sample audit reports six valid timestamped records, 225 ms median observed delay, 1,407.5 ms P95, one record above the 1,000 ms threshold, one incomplete quote, and one crossed quote. Those figures describe only the supplied synthetic rows.
 
