@@ -1,0 +1,18 @@
+{
+  "label": "Synthetic two-feed comparison only",
+  "feed_a": "sample_feed_a.jsonl",
+  "feed_b": "sample_feed_b.jsonl",
+  "records_in_feed_a": 5,
+  "records_in_feed_b": 5,
+  "unique_event_ids_compared": 6,
+  "only_in_feed_a": 1,
+  "only_in_feed_b": 1,
+  "event_time_mismatches": 1,
+  "arrival_latency_mismatches": 1,
+  "quote_mismatches": 2,
+  "crossed_quotes_in_feed_a": 0,
+  "crossed_quotes_in_feed_b": 1,
+  "timestamp_tolerance_ms": 100.0,
+  "feed_a_errors": [],
+  "feed_b_errors": []
+}

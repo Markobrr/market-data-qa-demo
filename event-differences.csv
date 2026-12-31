@@ -1,0 +1,7 @@
+event_id,status,event_time_delta_ms_b_minus_a,feed_a_latency_ms,feed_b_latency_ms,latency_delta_ms_b_minus_a,feed_a_bid,feed_b_bid,bid_delta_b_minus_a,feed_a_ask,feed_b_ask,ask_delta_b_minus_a
+CMP-201,match_within_tolerance,30.0,40.0,40.0,0.0,0.41,0.41,0.00,0.43,0.43,0.00
+CMP-202,arrival_latency_mismatch;quote_mismatch,0.0,120.0,260.0,140.0,0.52,0.53,0.01,0.54,0.54,0.00
+CMP-203,event_time_mismatch,350.0,75.0,75.0,0.0,0.56,0.56,0.00,0.58,0.58,0.00
+CMP-204,quote_mismatch;feed_b_crossed,0.0,200.0,210.0,10.0,0.33,0.37,0.04,0.36,0.36,0.00
+CMP-205,only_in_feed_a,,,,,0.44,,,0.46,,
+CMP-206,only_in_feed_b,,,,,,0.49,,,0.51,

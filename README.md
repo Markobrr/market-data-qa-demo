@@ -51,6 +51,15 @@ For each signal, the script selects the first valid quote for the same synthetic
 The command writes `paper_replay.csv` and `paper_replay_summary.json`. “Stake units” are scenario units, not dollars. This is a mechanical friction illustration, not strategy PnL or a forecast.
 
 
+## Compare two feed snapshots
+
+```bash
+python compare_feeds.py sample_feed_a.jsonl sample_feed_b.jsonl --output comparison-output --timestamp-tolerance-ms 100
+```
+
+The comparison matches records by `event_id` and reports missing events, event-time and arrival-latency differences, bid/ask differences, and crossed quotes. It does not determine which feed is correct. The buyer must define timestamp semantics, trusted sources, and tolerances.
+
+The bundled synthetic result contains five records per feed and six unique event IDs. It shows one event present only in each feed, one event-time mismatch, one arrival-latency mismatch, two quote mismatches, and one crossed quote in Feed B. See [`comparison-summary.json`](comparison-summary.json) and [`event-differences.csv`](event-differences.csv). These are invented values, not live-feed results.
 ## Included sample files
 
 
@@ -78,3 +87,4 @@ The current Fiverr Standard package is a fixed-scope paid pilot at USD 100, with
 
 
 It covers one signal feed and one authorized market-data feed across up to five agreed events, a paper-only replay, and a concise findings note. Checks can include timestamps, gaps when you provide the expected update cadence, stale values, schema consistency, and observed latency. Event matching uses agreed IDs or a crosswalk you provide; I do not infer cross-provider mappings. Replay uses fee and spread assumptions agreed in advance. Premium also includes a reusable Python validation script and setup notes.
+
